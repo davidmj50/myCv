@@ -1,0 +1,617 @@
+﻿<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José David Morales Jiménez · Portfolio 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="progress-bar"></div>
+
+  <header id="site-header">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Volver al inicio">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+            <defs>
+              <linearGradient id="logo-g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#22d3ee" />
+                <stop offset="100%" stop-color="#8b5cf6" />
+              </linearGradient>
+            </defs>
+            <rect x="3" y="4" width="26" height="24" rx="7" fill="none" stroke="url(#logo-g)" stroke-width="1.5"/>
+            <path d="M9.5 21.5V10.5h4.1c2.8 0 4.7 1.8 4.7 4.3 0 2.6-1.9 4.6-4.7 4.6h-4.1z" fill="none" stroke="#e8f0fe" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18.4 10.8 23 21.4" fill="none" stroke="#e8f0fe" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M22.6 10.8 20 16.7" fill="none" stroke="#e8f0fe" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>David Morales</h1>
+          <p>// .NET · Angular · Azure</p>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones principales" id="nav-links">
+        <a href="#about"><span>Sobre mí</span></a>
+        <a href="#skills"><span>Stack</span></a>
+        <a href="#experience"><span>Experiencia</span></a>
+        <a href="#ai"><span>IA & automatización</span></a>
+        <a href="#contact"><span>Contacto</span></a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+        <a href="https://davidmorales.netlify.app" target="_blank" rel="noopener noreferrer" class="btn-outline">
+          CV en línea
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17 17 7M8 7h9v9"/>
+          </svg>
+        </a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-shell" id="hero">
+    <!-- ====================================================
+         HERO
+    ==================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-eyebrow reveal">
+          <span class="eyebrow-dot"></span>
+          Ingeniero de sistemas · Medellín, Colombia
+        </div>
+
+        <h2 class="hero-title reveal reveal-delay-1" id="hero-title">
+          <span class="line">Creo soluciones</span>
+          <span class="line"><span class="gradient-word">full&#8209;stack</span></span>
+          <span class="line">elegantes.</span>
+        </h2>
+
+        <p class="hero-sub reveal reveal-delay-2">
+          Especializado en backend <code>.NET</code>, frontends modernos con
+          <code>Angular</code>, bases de datos <code>SQL Server</code> y
+          despliegues en <code>Azure</code>.
+        </p>
+
+        <div class="hero-stats reveal reveal-delay-3">
+          <div class="hero-stat">
+            <strong data-counter="4">4+</strong>
+            <span>Años de experiencia</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-counter="3">3+</strong>
+            <span>Empresas</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-counter="10">10+</strong>
+            <span>Tecnologías</span>
+          </div>
+        </div>
+
+        <div class="hero-ctas reveal reveal-delay-4">
+          <a href="#contact" class="btn-primary">
+            Hablemos de tu proyecto
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </a>
+          <a href="#experience" class="btn-outline">Ver experiencia</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-glow-ring"></div>
+
+        <article class="hero-card card-3d">
+          <div class="card-top-row">
+            <div class="card-identity-row">
+              <div class="card-avatar">DM</div>
+              <div class="card-title-block">
+                <p class="card-name">José David Morales J.</p>
+                <p class="card-role">// Solution Consultant · .NET</p>
+              </div>
+            </div>
+            <span class="card-badge-avail">● Disponible</span>
+          </div>
+
+          <div class="card-divider"></div>
+
+          <p class="card-desc">
+            Diseño APIs REST/gRPC, microservicios y frontends reusables,
+            aplicando DDD, patrones de repositorio y CI/CD.
+          </p>
+
+          <div class="card-metrics">
+            <div class="card-metric">
+              <strong>+4</strong>
+              <span>años dev</span>
+            </div>
+            <div class="card-metric">
+              <strong>.NET</strong>
+              <span>backend</span>
+            </div>
+            <div class="card-metric">
+              <strong>Azure</strong>
+              <span>cloud</span>
+            </div>
+          </div>
+
+          <div class="card-tech-tags">
+            <span class="card-tech-tag">C#</span>
+            <span class="card-tech-tag">Angular</span>
+            <span class="card-tech-tag">SQL Server</span>
+            <span class="card-tech-tag">RabbitMQ</span>
+            <span class="card-tech-tag">gRPC</span>
+            <span class="card-tech-tag">DevOps</span>
+          </div>
+        </article>
+
+        <div class="floating-badge fb1">Microservicios · Ocelot · gRPC</div>
+        <div class="floating-badge fb2">Azure DevOps · CI/CD · Git</div>
+        <div class="floating-badge fb3">Arquitecturas limpias · DDD</div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         ABOUT
+    ==================================================== -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="section-header-row">
+        <div class="reveal">
+          <p class="section-eyebrow">Sobre mí</p>
+          <h2 class="section-title" id="about-title">
+            De Medellín al mundo,<br>código con <span class="accent">propósito</span>.
+          </h2>
+        </div>
+        <p class="section-desc reveal reveal-delay-1">
+          Ingeniero de sistemas con experiencia construyendo soluciones
+          empresariales de punta a punta: diseño de datos, APIs, frontends y
+          despliegue en la nube.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card about-card reveal">
+          <h3>Perfil profesional</h3>
+          <p>
+            Analista desarrollador con más de cuatro años de experiencia en backend .NET
+            Framework y .NET Core creando servicios REST, SOAP y gRPC, así como aplicaciones
+            frontend con Angular, Razor Pages y componentes web modernos.
+          </p>
+          <p>
+            Me siento cómodo trabajando con bases de datos SQL Server y MySQL, diseñando
+            modelos relacionales, stored procedures y consultas optimizadas. Manejo Azure DevOps,
+            Git, integración continua y despliegue de aplicaciones en Azure.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Backend .NET · APIs REST/gRPC</span>
+            <span class="chip">Angular · SPA responsivas</span>
+            <span class="chip">SQL Server · DataWarehousing</span>
+            <span class="chip">Azure · DevOps · CI/CD</span>
+            <span class="chip">Microservicios · DDD</span>
+          </div>
+        </article>
+
+        <aside class="glass-card reveal reveal-delay-1" aria-label="Snapshot profesional">
+          <h3 class="snapshot-title">En resumen</h3>
+          <div class="info-grid">
+            <div class="info-item">
+              <h4>Rol actual</h4>
+              <ul>
+                <li>Solution Consultant / Systems Engineer</li>
+                <li>Experiencia en banca y sector financiero</li>
+              </ul>
+            </div>
+            <div class="info-item">
+              <h4>Ubicación</h4>
+              <ul>
+                <li>Medellín, Antioquia, Colombia</li>
+                <li>Trabajo remoto · híbrido · LATAM/Global</li>
+              </ul>
+            </div>
+            <div class="info-item">
+              <h4>Idiomas</h4>
+              <ul>
+                <li>Español nativo</li>
+                <li>Inglés intermedio (B1+)</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         SKILLS
+    ==================================================== -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="section-header-row">
+        <div class="reveal">
+          <p class="section-eyebrow">Stack técnico</p>
+          <h2 class="section-title" id="skills-title">
+            Una base sólida en<br><span class="accent">.NET, Angular y datos</span>.
+          </h2>
+        </div>
+        <p class="section-desc reveal reveal-delay-1">
+          Combinación de backend robusto, frontends limpios y bases de datos
+          bien diseñadas, apoyado por buenas prácticas de arquitectura.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-cat="backend">
+          <div class="skill-card-icon">⬡</div>
+          <h4>Backend & APIs</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">.NET Framework</span>
+            <span class="skill-tag">.NET Core</span>
+            <span class="skill-tag">REST · SOAP</span>
+            <span class="skill-tag">gRPC</span>
+            <span class="skill-tag">Microservicios</span>
+            <span class="skill-tag">Ocelot</span>
+            <span class="skill-tag">Entity Framework</span>
+            <span class="skill-tag">LINQ</span>
+            <span class="skill-tag">RabbitMQ</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-1" data-cat="frontend">
+          <div class="skill-card-icon">◈</div>
+          <h4>Frontend</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Razor Pages</span>
+            <span class="skill-tag">MVC</span>
+            <span class="skill-tag">HTML5 · CSS3</span>
+            <span class="skill-tag">Tailwind</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React*</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-2" data-cat="data">
+          <div class="skill-card-icon">◫</div>
+          <h4>Bases de datos</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Stored Procedures</span>
+            <span class="skill-tag">T-SQL</span>
+            <span class="skill-tag">SSIS</span>
+            <span class="skill-tag">SSRS</span>
+            <span class="skill-tag">SSAS</span>
+            <span class="skill-tag">DataWarehouse</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-3" data-cat="devops">
+          <div class="skill-card-icon">⬢</div>
+          <h4>DevOps & nube</h4>
+          <div class="skill-tags">
+            <span class="skill-tag">Azure DevOps</span>
+            <span class="skill-tag">Pipelines CI/CD</span>
+            <span class="skill-tag">Git · GitFlow</span>
+            <span class="skill-tag">Azure App Service</span>
+            <span class="skill-tag">Azure SQL DB</span>
+            <span class="skill-tag">Docker*</span>
+          </div>
+        </div>
+      </div>
+      <p class="skills-note">
+        * Experiencia puntual / en adopción
+      </p>
+    </section>
+
+    <!-- ====================================================
+         EXPERIENCE
+    ==================================================== -->
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="section-header-row">
+        <div class="reveal">
+          <p class="section-eyebrow">Experiencia</p>
+          <h2 class="section-title" id="experience-title">
+            Proyectos reales en <span class="accent">banca</span>,<br>software y sector público.
+          </h2>
+        </div>
+        <p class="section-desc reveal reveal-delay-1">
+          He participado en todo el ciclo de vida del software: desde
+          levantamiento de requerimientos hasta soporte en producción.
+        </p>
+      </div>
+
+      <div class="experience-layout">
+        <article class="glass-card reveal">
+          <nav class="timeline" aria-label="Línea de tiempo profesional">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-company">
+                <svg viewBox="0 0 12 12" width="8" height="8" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                Sophos Solutions
+              </span>
+              <h3 class="timeline-role">Solution Consultant I · Backend .NET</h3>
+              <p class="timeline-period">2021 – Actualidad</p>
+              <ul class="timeline-list">
+                <li>Desarrollo de APIs REST y gRPC en .NET Core, aplicando patrones Repository y Onion Architecture.</li>
+                <li>Implementación de microservicios con Ocelot, mensajería con RabbitMQ y SQL Server.</li>
+                <li>Soluciones para clientes del sector financiero con foco en calidad, rendimiento y seguridad.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-company">
+                <svg viewBox="0 0 12 12" width="8" height="8" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                Personal Soft S.A.
+              </span>
+              <h3 class="timeline-role">Analista de ingeniería de software junior</h3>
+              <p class="timeline-period">2019 – 2021</p>
+              <ul class="timeline-list">
+                <li>Backend de aplicaciones web y servicios REST/SOAP en C# .NET con Entity Framework.</li>
+                <li>Frontends con Angular, CSS, JavaScript, jQuery y aplicaciones MVC/Razor.</li>
+                <li>Soporte de aplicaciones y bases de datos en C#, SQL Server y MySQL.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-company">
+                <svg viewBox="0 0 12 12" width="8" height="8" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+                Ekisa · Alcaldía de Medellín
+              </span>
+              <h3 class="timeline-role">Practicante · Desarrollo & BI</h3>
+              <p class="timeline-period">2016 – 2018</p>
+              <ul class="timeline-list">
+                <li>Aplicaciones con WebForms y WCF en VB/C# .NET, SQL Server y Microsoft Access.</li>
+                <li>Macros y reportes en Excel para análisis de datos.</li>
+                <li>Diseño de reportes, cubos y data warehouse con SSIS, SSRS y SSAS.</li>
+              </ul>
+            </div>
+          </nav>
+        </article>
+
+        <aside class="glass-card education-card reveal reveal-delay-1">
+          <h3>Formación académica</h3>
+          <div class="edu-item">
+            <strong>Ingeniero de sistemas</strong>
+            <span>Instituto Tecnológico Metropolitano (ITM) · Medellín</span>
+          </div>
+          <div class="edu-item">
+            <strong>Tecnólogo en sistemas de información</strong>
+            <span>Instituto Tecnológico Metropolitano (ITM)</span>
+          </div>
+
+          <div class="education-meta">
+            <p class="education-meta-label">// áreas de aplicación</p>
+            <div class="chip-row chip-row-compact">
+              <span class="chip">Banca · Fintech</span>
+              <span class="chip">Sector público</span>
+              <span class="chip">Software empresarial</span>
+              <span class="chip">BI · Reportería</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         AI & AUTOMATION
+    ==================================================== -->
+    <section id="ai" aria-labelledby="ai-title">
+      <div class="section-header-row">
+        <div class="reveal">
+          <p class="section-eyebrow">IA & automatización</p>
+          <h2 class="section-title" id="ai-title">
+            Aprovechando modelos y agentes<br>para ir <span class="accent">más lejos</span>.
+          </h2>
+        </div>
+        <p class="section-desc reveal reveal-delay-1">
+          Integro flujos de trabajo con IA y automatización para construir
+          soluciones más inteligentes, observables y mantenibles.
+        </p>
+      </div>
+
+      <div class="ai-layout">
+        <article class="glass-card ai-main-card reveal">
+          <div class="orbit-bg">
+            <svg viewBox="0 0 400 400" fill="none">
+              <circle cx="200" cy="200" r="155" stroke="rgba(139,92,246,0.4)" stroke-width="0.8"/>
+              <circle cx="200" cy="200" r="110" stroke="rgba(34,211,238,0.3)"  stroke-width="0.7"/>
+              <circle cx="200" cy="200" r="68"  stroke="rgba(245,158,11,0.25)"  stroke-width="0.6"/>
+              <circle cx="200" cy="200" r="36"  fill="rgba(139,92,246,0.08)"/>
+            </svg>
+          </div>
+
+          <div class="ai-content">
+            <p class="ai-stack-label">// LLMs · Agentes · n8n</p>
+            <h3 class="ai-headline">Stack de IA orquestada.</h3>
+            <p class="ai-sub">
+              Me apoyo en modelos de lenguaje y automatizaciones para documentar,
+              generar código, probar servicios y conectar aplicaciones de negocio.
+            </p>
+
+            <div class="ai-badges">
+              <span class="ai-badge">Claude Code · Opus · Sonnet</span>
+              <span class="ai-badge">GPT · Codex</span>
+              <span class="ai-badge">Gemini</span>
+              <span class="ai-badge">LLMs locales (Qwen)</span>
+              <span class="ai-badge">n8n · Webhooks</span>
+            </div>
+
+            <div class="ai-columns">
+              <div class="ai-col-block">
+                <h4>Desarrollo asistido</h4>
+                <ul>
+                  <li>Diseño de arquitecturas y diagramas.</li>
+                  <li>Generación de esqueletos de servicios.</li>
+                  <li>Refactorización y documentación de código.</li>
+                </ul>
+              </div>
+              <div class="ai-col-block">
+                <h4>Automatización con n8n</h4>
+                <ul>
+                  <li>Flujos con webhooks y rate limiting.</li>
+                  <li>Orquestación de llamadas a APIs y LLMs.</li>
+                  <li>Alertas a Telegram/Slack y logging.</li>
+                </ul>
+              </div>
+              <div class="ai-col-block">
+                <h4>LLMs locales</h4>
+                <ul>
+                  <li>Modelos como Qwen en entorno local.</li>
+                  <li>Datos sensibles sin salir del infra.</li>
+                  <li>Agentes especializados internos.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="glass-card ai-benefit-card reveal reveal-delay-1">
+          <h3>Cómo te ayuda en tus proyectos</h3>
+          <div class="benefit-list">
+            <div class="benefit-item">
+              <strong>Más velocidad</strong>
+              Al prototipar módulos, endpoints y pruebas con asistencia de IA.
+            </div>
+            <div class="benefit-item">
+              <strong>Mejor documentación</strong>
+              Resúmenes claros de APIs y flujos de negocio generados automáticamente.
+            </div>
+            <div class="benefit-item">
+              <strong>Automatizaciones</strong>
+              Conecta sistemas legacy con nuevas aplicaciones mediante n8n.
+            </div>
+            <div class="benefit-item">
+              <strong>Menos errores</strong>
+              Tests, validaciones y revisiones asistidas por modelos de IA.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         CONTACT
+    ==================================================== -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="section-header-row">
+        <div class="reveal">
+          <p class="section-eyebrow">Contacto</p>
+          <h2 class="section-title" id="contact-title">
+            ¿Tienes un <span class="accent">proyecto</span> en mente?
+          </h2>
+        </div>
+        <p class="section-desc reveal reveal-delay-1">
+          Si buscas a alguien que combine backend sólido, frontends modernos y
+          criterio de negocio, estaré encantado de conversar.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <article class="glass-card contact-info-card reveal">
+          <h3>Hablemos</h3>
+          <p class="contact-desc">
+            Prefiero empezar por una conversación corta donde revisemos tu idea,
+            el contexto de negocio y los sistemas que ya tienes. A partir de ahí
+            planteamos soluciones, roadmap y tecnología.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:davidmj950@gmail.com" class="contact-link-item">
+              <div class="contact-link-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M5 7.5 12 12l7-4.5"/>
+                </svg>
+              </div>
+              <div class="contact-link-text">
+                <span>Email</span>
+                <strong>davidmj950@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="https://co.linkedin.com/in/david-morales94" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+              <div class="contact-link-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6.5 6.5h.01"/>
+                  <rect x="4" y="9" width="5" height="11" rx="1"/>
+                  <path d="M11 10h4a3 3 0 0 1 3 3v7h-5v-6.5"/>
+                </svg>
+              </div>
+              <div class="contact-link-text">
+                <span>LinkedIn</span>
+                <strong>/in/david-morales94</strong>
+              </div>
+            </a>
+
+            <a href="https://davidmorales.netlify.app" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+              <div class="contact-link-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M3 12h18M12 3a14.5 14.5 0 0 1 4 9 14.5 14.5 0 0 1-4 9 14.5 14.5 0 0 1-4-9 14.5 14.5 0 0 1 4-9z"/>
+                </svg>
+              </div>
+              <div class="contact-link-text">
+                <span>Sitio actual</span>
+                <strong>davidmorales.netlify.app</strong>
+              </div>
+            </a>
+          </div>
+        </article>
+
+        <form class="glass-card contact-form-card reveal reveal-delay-1" autocomplete="off" aria-label="Formulario de contacto (demo)">
+          <div class="form-field">
+            <label for="name">// nombre</label>
+            <input id="name" name="name" type="text" placeholder="¿Cómo te llamas?" />
+          </div>
+          <div class="form-field">
+            <label for="email">// correo</label>
+            <input id="email" name="email" type="email" placeholder="tu@email.com" />
+          </div>
+          <div class="form-field">
+            <label for="message">// mensaje</label>
+            <textarea id="message" name="message" placeholder="Cuéntame brevemente sobre tu proyecto..."></textarea>
+          </div>
+          <button class="btn-primary contact-submit-btn" type="button">
+            Enviar mensaje
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2 11 13M22 2 15 22 11 13 2 9l20-7z"/>
+            </svg>
+          </button>
+          <p class="form-note">
+            Este formulario es solo de demostración. Escríbeme directamente al correo o por LinkedIn.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">
+        <p>© <span id="year"></span> <strong>José David Morales Jiménez</strong></p>
+        <p class="footer-note">Diseñado y construido a mano con enfoque en detalle.</p>
+      </div>
+      <p class="footer-stack">
+        .NET · Angular · SQL Server · Azure<br>
+        <span class="footer-stack-highlight">+ Claude · n8n · LLMs locales</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
