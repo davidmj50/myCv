@@ -117,17 +117,24 @@ body::after {
 
 main { position: relative; z-index: 1; }
 
+section {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 820px;
+}
+
 /* ========================================================
    PROGRESS BAR
 ======================================================== */
 #progress-bar {
   position: fixed;
   top: 0; left: 0;
-  width: 0%;
+  width: 100%;
   height: 2.5px;
   background: linear-gradient(90deg, var(--cyan), var(--violet), var(--amber));
   z-index: 1000;
-  transition: width 80ms linear;
+  transform: scaleX(0);
+  transform-origin: left center;
+  will-change: transform;
   box-shadow: 0 0 10px rgba(34,211,238,0.7);
 }
 
@@ -1097,6 +1104,7 @@ section { margin-top: clamp(var(--space-16), 12vh, var(--space-24)); }
 }
 
 .contact-form-card { display: grid; gap: var(--space-4); }
+.hidden-field { display: none; }
 .form-field { display: grid; gap: 0.3rem; }
 .form-field label {
   font-size: var(--text-xs);
@@ -1126,6 +1134,9 @@ section { margin-top: clamp(var(--space-16), 12vh, var(--space-24)); }
   color: var(--text-faint);
   font-style: italic;
 }
+.form-note[data-state="loading"] { color: var(--cyan); }
+.form-note[data-state="success"] { color: var(--green); }
+.form-note[data-state="error"] { color: var(--amber); }
 
 /* ========================================================
    FOOTER
@@ -1255,6 +1266,82 @@ footer::before {
   .card-metrics { grid-template-columns: 1fr; gap: var(--space-1); }
 }
 
+@media (max-width: 768px), (hover: none) and (pointer: coarse) {
+  html { scroll-behavior: auto; }
+
+  body {
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(34,211,238,0.08) 0, transparent 42%),
+      radial-gradient(circle at 85% 5%, rgba(139,92,246,0.10) 0, transparent 44%),
+      radial-gradient(rgba(148,163,184,0.05) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 30px 30px;
+  }
+
+  body::before,
+  body::after {
+    display: none;
+  }
+
+  header,
+  header.nav-open .nav-links,
+  .hero-stat,
+  .floating-badge,
+  .glass-card {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  header.scrolled {
+    box-shadow: 0 2px 16px rgba(2,6,18,0.55);
+  }
+
+  #progress-bar {
+    box-shadow: none;
+  }
+
+  .reveal,
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .eyebrow-dot,
+  .hero-card::before,
+  .floating-badge,
+  .ai-main-card .orbit-bg svg {
+    animation: none;
+  }
+
+  .hero-card,
+  .skill-card {
+    transform-style: flat;
+    transform: none;
+    transition: border-color var(--t-fast), background var(--t-fast);
+  }
+
+  .hero-card:hover,
+  .skill-card:hover,
+  .glass-card:hover {
+    transform: none;
+  }
+
+  .hero-card,
+  .glass-card,
+  .skill-card {
+    box-shadow: 0 14px 32px rgba(2,6,18,0.45);
+  }
+
+  .hero-card::before {
+    filter: none;
+    opacity: 0.55;
+  }
+
+  .floating-badge {
+    box-shadow: 0 6px 14px rgba(2,6,18,0.45);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -1327,6 +1414,11 @@ footer::before {
 .contact-submit-btn {
   width: 100%;
   justify-content: center;
+}
+.contact-submit-btn:disabled {
+  cursor: wait;
+  opacity: 0.7;
+  transform: none;
 }
 
 .footer-note {
